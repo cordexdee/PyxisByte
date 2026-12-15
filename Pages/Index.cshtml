@@ -1,0 +1,58 @@
+@page
+@model IndexModel
+@{ ViewData["Title"] = "Ideas, Code, Innovation"; }
+<main id="top">
+<div class="hero">
+<div class="px" aria-hidden="true"><span style="left:0;top:20px"></span><span style="left:40px;top:0"></span><span style="left:80px;top:34px"></span><span style="left:40px;top:50px"></span></div>
+<div class="wrap">
+<div>
+<h1>We build software that knows where it's going.</h1>
+<p class="lead">@Model.Site.CompanyName designs and engineers web platforms, APIs and enterprise systems for teams that need to ship with confidence.</p>
+<div class="cta"><a class="btn" asp-page="/Index" asp-fragment="contact">Start a project</a><a class="btn alt" asp-page="/Index" asp-fragment="services">See what we build</a></div>
+<div class="tag"><hr><span>Ideas</span><i></i><span>Code</span><i></i><span>Innovation</span></div>
+</div>
+<svg class="compass" id="compass" viewBox="0 0 400 400" role="img" aria-label="Compass rose with an orange needle that follows your cursor">
+<circle class="ring" cx="200" cy="200" r="176"/>
+<circle class="ring2" cx="200" cy="200" r="150"/>
+<g id="k"><polygon class="star" points="200,28 213,187 187,187"/><polygon class="star" points="200,372 213,213 187,213"/><polygon class="star" points="372,200 213,187 213,213"/><polygon class="star" points="28,200 187,187 187,213"/></g>
+<g transform="translate(200 200) rotate(45) scale(.62) translate(-200 -200)"><use href="#k" class="d" style="fill:var(--sky)"/></g>
+<g id="needle" transform="rotate(45 200 200)"><polygon fill="#F59A0B" points="200,40 216,200 184,200"/><polygon fill="#0A2266" points="200,360 216,200 184,200"/><circle cx="200" cy="200" r="16" fill="#F59A0B"/><circle cx="200" cy="200" r="8" fill="#DFF3FF"/></g>
+</svg>
+</div>
+</div>
+
+<section id="services"><div class="wrap">
+<h2>Engineering for the systems your business runs on</h2>
+<p class="sub">From a first prototype to a platform used every day, we cover the full stack.</p>
+<div class="svc">
+<div class="row"><h3>Custom software</h3><p>Purpose-built applications shaped around your workflows, with clean architecture that stays easy to change.</p></div>
+<div class="row"><h3>Web and enterprise apps</h3><p>Secure, responsive portals, dashboards, billing and inventory systems, with data-rich interfaces your teams enjoy using.</p></div>
+<div class="row"><h3>APIs and integration</h3><p>Reliable services that connect your tools, payment providers and legacy systems into one consistent flow of data.</p></div>
+<div class="row"><h3>Cloud and DevOps</h3><p>Containerised deployments, automated pipelines and monitoring, so releases are routine rather than risky.</p></div>
+</div>
+</div></section>
+
+<section id="approach" class="band"><div class="wrap">
+<h2>A clear route from idea to launch</h2>
+<p class="sub">Every project follows the same four legs, with you in the loop at each one.</p>
+<ol class="steps">
+<li><h3>Discover</h3><p>We map goals, users and constraints, then agree what success looks like.</p></li>
+<li><h3>Design</h3><p>Architecture and interface designs you can review before any code is written.</p></li>
+<li><h3>Build</h3><p>Short iterations with working software delivered and demoed every sprint.</p></li>
+<li><h3>Launch and support</h3><p>Tested releases, monitoring and ongoing improvements after go-live.</p></li>
+</ol>
+</div></section>
+
+<section id="stack"><div class="wrap">
+<h2>Tools we trust in production</h2>
+<p class="sub">Proven technology, chosen for the problem rather than the trend.</p>
+<div class="chips"><span>C# and .NET</span><span>ASP.NET Core</span><span>Entity Framework Core</span><span>SQL Server</span><span>Docker</span><span>Azure</span><span>REST APIs</span><span>JavaScript and TypeScript</span><span>DevExtreme</span><span>CI/CD</span></div>
+</div></section>
+
+<section id="contact" style="padding-top:0"><div class="wrap">
+<div class="contact">
+<div><h2 style="max-width:14em">Have an idea? Let's chart it.</h2><p>Tell us what you want to build and we'll reply within one working day.</p></div>
+<a class="btn" href="mailto:@Model.Site.Email">Email @Model.Site.Email</a>
+</div>
+</div></section>
+</main>

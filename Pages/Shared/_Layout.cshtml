@@ -1,0 +1,26 @@
+@inject IOptions<SiteSettings> SiteOptions
+@{
+    var site = SiteOptions.Value;
+}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>@ViewData["Title"] | @site.CompanyName</title>
+<meta name="description" content="@site.CompanyName designs and engineers web platforms, APIs and enterprise systems.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="~/css/site.css" asp-append-version="true">
+</head>
+<body>
+<header><div class="wrap bar">
+<a class="brand" asp-page="/Index" asp-fragment="top">Pyxis<b>Byte</b></a>
+<nav><a asp-page="/Index" asp-fragment="services">Services</a><a asp-page="/Index" asp-fragment="approach">Approach</a><a asp-page="/Index" asp-fragment="stack">Technology</a><a class="btn" asp-page="/Index" asp-fragment="contact">Start a project</a></nav>
+</div></header>
+@RenderBody()
+<footer><div class="wrap"><span><strong>@site.CompanyName</strong> &middot; @site.Tagline</span><span>&copy; @DateTime.Now.Year @site.CompanyName. All rights reserved.</span></div></footer>
+<script src="~/js/site.js" asp-append-version="true"></script>
+</body>
+</html>
